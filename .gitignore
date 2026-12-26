@@ -1,0 +1,7 @@
+# Rohaufnahmen (zu gross fuer GitHub, separat ablegen)
+*.mcap
+
+# Zwischenergebnisse ueber 100 MB, neu erzeugbar mit Opus5.6/scripts/run_all.sh
+/Opus5.6/1_extracted/scan_xyz.npy
+/Opus5.6/1_extracted/scan_dt_us.npy
+/Opus5.6/3_clean/map.npz
