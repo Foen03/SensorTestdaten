@@ -1,0 +1,14 @@
+=== 5b_details.py
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/runner/work/OpenUSD/OpenUSD/pxr/base/arch/assumptions.cpp
+     Line: 140
+building 481
+wall 186
+fence 25
+pole 1462
+traffic sign 166
+vegetation 7223
+car 1555
+bus 1
+bicycle 1

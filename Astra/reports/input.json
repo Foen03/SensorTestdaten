@@ -1,0 +1,70 @@
+{
+  "file": "sensors_20261107_123447_0.mcap",
+  "sha256": "dcf80bef0355a3c1f625a0200c95b776031628ebf62768d4ffffa946174edff7",
+  "topics": {
+    "/tf_static": 3,
+    "/diagnostics": 258,
+    "/novatel/oem7/bestgnsspos": 1288,
+    "/novatel/oem7/inspvax": 129,
+    "/my_camera/pylon_ros2_camera_node/camera_info": 2565,
+    "/novatel/oem7/gps": 6437,
+    "/my_camera/pylon_ros2_camera_node/image_raw": 2565,
+    "/novatel/oem7/imu/data": 12874,
+    "/novatel/oem7/imu/data_raw": 25746,
+    "/novatel/oem7/inspva": 6436,
+    "/rslidar_points": 1287,
+    "/novatel/oem7/odom": 12871,
+    "/novatel/oem7/time": 129
+  },
+  "fields": [
+    [
+      "x",
+      0,
+      7
+    ],
+    [
+      "y",
+      4,
+      7
+    ],
+    [
+      "z",
+      8,
+      7
+    ],
+    [
+      "intensity",
+      12,
+      7
+    ],
+    [
+      "ring",
+      16,
+      4
+    ],
+    [
+      "timestamp",
+      18,
+      8
+    ]
+  ],
+  "camera": [
+    1928,
+    1200,
+    "bayer_rggb8"
+  ],
+  "tf": [
+    [
+      "base_link",
+      "imu_link"
+    ],
+    [
+      "imu_link",
+      "pylon_camera"
+    ],
+    [
+      "pylon_camera",
+      "rslidar"
+    ]
+  ]
+}

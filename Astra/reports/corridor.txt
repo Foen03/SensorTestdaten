@@ -1,0 +1,5 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/runner/work/OpenUSD/OpenUSD/pxr/base/arch/assumptions.cpp
+     Line: 140
+{'start_xyz': array([-8.90547069,  0.99509536, -0.1598472 ]), 'end_xyz': array([-2.0108145 , 33.72682639,  0.0956113 ]), 'yaw_deg': 78.10503054785222, 'length_m': 4.0, 'width_m': 1.4, 'travel_m': np.float64(33.449999999999996), 'min_center_clearance_m': 1.1672617529928753, 'observed_fraction': 1.0, 'max_grade': 0.03710940759236074, 'grid_m': 0.05}

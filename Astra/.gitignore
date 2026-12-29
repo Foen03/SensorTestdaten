@@ -1,0 +1,11 @@
+.venv/
+.uv-cache/
+__pycache__/
+1_extracted/
+2_slam/
+3_clean/
+4_geometry/
+*.log
+.cache/
+runs/
+Astra-Isaac.zip

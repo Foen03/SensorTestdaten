@@ -1,0 +1,7 @@
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/runner/work/OpenUSD/OpenUSD/pxr/base/arch/assumptions.cpp
+     Line: 140
+scene.usda 30 Regeln, 0 Meldungen, alle Assets aufgelöst, Physik gültig, 667 Kollisionsformen
+drive.usda 30 Regeln, 0 Meldungen, alle Assets aufgelöst, Physik gültig, 667 Kollisionsformen
+Astra-Isaac.zip 42719798

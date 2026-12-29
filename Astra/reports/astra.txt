@@ -1,0 +1,39 @@
+=== 6_check.py
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/runner/work/OpenUSD/OpenUSD/pxr/base/arch/assumptions.cpp
+     Line: 140
+USD-Pruefer: 30 Regeln, 0 Meldungen
+nicht aufloesbare Verweise: 0
+Einheit m: 1.0  oben: Z  defaultPrim: /World
+{'Prims': 2175, 'RigidBodies': 0, 'PhysicsScene': 1, 'Kollisionsformen': 667, 'davon ohne Reibmaterial': 0, 'Netze mit Topologiefehler': 0, 'Geometrie ohne Material': 0}
+Physikparser: Scene 1 von 1 gueltig, RigidBodyMaterial 3 von 3 gueltig, CubeShape 44 von 44 gueltig, CylinderShape 435 von 435 gueltig, MeshShape 188 von 188 gueltig
+
+Befahrbarkeit (Kollisionskoerper)
+   Boden: 281790 Dreiecke, davon 100.00 % mit Normale nach oben; Loecher im Umkreis von 15 m: 0 von 539875 Rasterpunkten
+   Weg 208 m: groesste Stufe auf 10 cm 0.4 cm; LiDAR-Hoehe ueber USD-Boden 1.076 m (5-95 %: 1.062 bis 1.088)
+   engste Stellen zwischen Fahrlinie (LiDAR-Mitte) und Hindernis: 0.66 m Furniture/Wall_19 bei (9,50); 0.69 m Furniture/Pole_090 bei (8,50); 0.70 m Furniture/Wall_18 bei (6,41); 0.75 m Furniture/Pole_087 bei (6,41)
+
+Kamera: 27429 echte LiDAR-Punkte ins Rohbild projiziert, USD gegen Kalibrierkette: Median 0.005 px, groesste Abweichung 0.02 px
+   Ersatz-Lochkamera (Brennweite/Apertur) gegen OpenCV-Modell ohne Verzeichnung: hoechstens 0.25 px
+
+Vergleich mit 52 echten Scans
+A) Abstand echter LiDAR-Punkte zur USD-Oberflaeche
+   bis 30 m: Median 1.6 cm, 90 % unter 5 cm, innerhalb 10 cm: 99 %
+   bis 80 m: Median 1.9 cm, 90 % unter 6 cm, innerhalb 10 cm: 95 %
+      bollard       n=   207  Median   1.1 cm  90 % <   3.6 cm
+      building      n=    68  Median   1.6 cm  90 % <   4.9 cm
+      car           n=  7303  Median   2.3 cm  90 % <   7.4 cm
+      obstacle      n=   198  Median   6.7 cm  90 % <  14.3 cm
+      pole          n=  1185  Median   1.9 cm  90 % <   6.0 cm
+      road          n= 18272  Median   1.1 cm  90 % <   3.0 cm
+      terrain       n=  2460  Median   1.9 cm  90 % <   5.2 cm
+      traffic sign  n=    94  Median   1.2 cm  90 % <   3.8 cm
+      tree          n=   510  Median   1.8 cm  90 % <   5.9 cm
+      vegetation    n= 11858  Median   2.0 cm  90 % <   4.3 cm
+      wall          n=  1977  Median   2.7 cm  90 % <   7.1 cm
+   Strahlfehler < 0.05 m (bis 30 m): 29.87 %
+   Strahlfehler < 0.10 m (bis 30 m): 48.73 %
+   Strahlfehler < 0.20 m (bis 30 m): 69.45 %
+B) Strahlen (bis 30 m, n=327302): stimmig 91.4 %, USD versperrt freie Sicht 6.3 %, Geometrie fehlt 2.3 %
+   versperrt durch: vegetation 2.9 %, road 0.7 %, wall 0.6 %, car 0.6 %, tree 0.5 %, pole 0.4 %

@@ -1,0 +1,37 @@
+=== 5_usd.py
+ ArchWarn: ARCH_CACHE_LINE_SIZE != Arch_ObtainCacheLineSize()
+ Function: Arch_ValidateAssumptions
+     File: /Users/runner/work/OpenUSD/OpenUSD/pxr/base/arch/assumptions.cpp
+     Line: 140
+[ 0.0 s] Boden: 252944 Dreiecke in 11 Kacheln
+[ 0.1 s] Gebaeude: 30 Fassaden
+Auto 00: 6 views, 35% surface
+Auto 01: 6 views, 38% surface
+Auto 02: 6 views, 30% surface
+Auto 03: 6 views, 33% surface
+Auto 04: 6 views, 39% surface
+Auto 05: 0 views, 0% surface
+Auto 06: 6 views, 45% surface
+Auto 07: 6 views, 25% surface
+Auto 08: 6 views, 47% surface
+Auto 09: 6 views, 27% surface
+Auto 10: 0 views, 0% surface
+Auto 11: 0 views, 0% surface
+Auto 12: 6 views, 21% surface
+Auto 13: 0 views, 0% surface
+Auto 14: 5 views, 14% surface
+Auto 15: 3 views, 20% surface
+Auto 16: 4 views, 21% surface
+Auto 17: 0 views, 0% surface
+Auto 18: 0 views, 0% surface
+Auto 19: 0 views, 0% surface
+Auto 20: 0 views, 0% surface
+Auto 21: 0 views, 0% surface
+Auto 22: 0 views, 0% surface
+Auto 23: 0 views, 0% surface
+Auto 24: 0 views, 0% surface
+[ 0.2 s] Fahrzeuge: 25 Autos, 1 Bus(se)
+[ 5.5 s] Vegetation: 159 Baeume, 668562 Laubflaechen
+[ 5.7 s] Kleinobjekte: 172 Masten/Poller, 43 Mauern, 85 Bloecke
+[ 5.8 s] Trajektorie: 1287 Posen
+[ 5.8 s] /Users/fon/TUM/WS26/AuTruck/SensorTestdaten/Astra/5_usd/scene.usda  (71 MB gesamt)

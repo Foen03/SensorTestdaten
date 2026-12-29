@@ -1,0 +1,55 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    endTimeCode = 7716
+    framesPerSecond = 60
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./scene.usda@
+    ]
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "EgoRig" (
+        active = false
+    )
+    {
+    }
+
+    over "EgoPath" (
+        active = false
+    )
+    {
+    }
+
+    def Xform "TestDrive"
+    {
+        def Xform "Start"
+        {
+            float xformOp:rotateZ = 78.105034
+            double3 xformOp:translate = (-8.905470692336742, 0.9950953600775927, -0.15984720139006922)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+        }
+
+        def Xform "Finish"
+        {
+            float xformOp:rotateZ = 78.105034
+            double3 xformOp:translate = (-2.010814497891902, 33.72682638610802, 0.09561130012363267)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+        }
+
+        def Camera "Overview"
+        {
+            float focalLength = 25
+            float horizontalAperture = 40
+            float verticalAperture = 25
+            matrix4d xformOp:transform = ( (0.7603444230958624, -0.6495200984319273, 0, 0), (0.37891921169298926, 0.44357227760957424, 0.8121969376611923, 0), (-0.5275382348958074, -0.617549412006225, 0.583383351196948, 0), (-21.73506960827282, -1.6932157558857122, 18, 1) )
+            uniform token[] xformOpOrder = ["xformOp:transform"]
+        }
+    }
+}
+
