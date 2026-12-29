@@ -1,0 +1,61 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary georeference = {
+            string datum = "WGS84"
+            string frame = "local ENU: +X east, +Y north, +Z up"
+            double origin_ellipsoidal_height_m = 521.7242119956751
+            double origin_latitude_deg = 48.26214090394435
+            double origin_longitude_deg = 11.669836879661306
+        }
+        dictionary source = {
+            string recording = "sensors_20261107_123447_0.mcap"
+            double time_code_0_unix_s = 1794054899.6484158
+            int time_codes_per_lidar_scan = 6
+        }
+    }
+    defaultPrim = "World"
+    endTimeCode = 7716
+    framesPerSecond = 60
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @./layers/details.usdc@,
+        @./layers/trajectory.usdc@,
+        @./layers/furniture.usdc@,
+        @./layers/vegetation.usdc@,
+        @./layers/vehicles.usdc@,
+        @./layers/buildings.usdc@,
+        @./layers/ground.usdc@
+    ]
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def PhysicsScene "PhysicsScene"
+    {
+        vector3f physics:gravityDirection = (0, 0, -1)
+        float physics:gravityMagnitude = 9.81
+    }
+
+    def "Lights"
+    {
+        def DomeLight "Sky"
+        {
+            color3f inputs:color = (0.93, 0.96, 1)
+            float inputs:intensity = 900
+        }
+
+        def DistantLight "Sun"
+        {
+            float inputs:angle = 12
+            float inputs:intensity = 600
+            float3 xformOp:rotateXYZ = (48, 0, 25)
+            uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+        }
+    }
+}
+
