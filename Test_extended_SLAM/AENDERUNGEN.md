@@ -63,7 +63,7 @@ Für die Physik bleibt es bei zwei konvexen Hüllen und vier Reifen je Auto.
 - **Breite:** Autos geraten bis zu 13 cm zu schmal. Der LiDAR misst nach einer Prüfung an Pollern rund 3 bis 4 cm zu weit. Das ist nicht korrigiert.
 - **Schwarzer Lack:** Er wirft wenig Laserlicht zurück. Solche Flächen bleiben leicht wellig.
 - **Wenige Messpunkte:** Autos mit weniger als 2000 Punkten behalten die einfache Grundform.
-- **Lange Fahrten:** Das SLAM braucht überschlägig knapp 1 GB Arbeitsspeicher je Fahrtminute. Der nächste Engpass ist `3b_clean.py` mit rund 7 GB für zwei Minuten.
+- **Lange Fahrten:** Das SLAM braucht überschlägig knapp 1 GB Arbeitsspeicher je Fahrtminute. Der nächste Engpass ist `3b_clean.py` mit 16 GB in der Spitze für zwei Minuten, bei längeren Fahrten mehr.
 - **Mehrere Aufnahmen:** Ein Lauf verarbeitet weiterhin genau eine MCAP-Datei.
 
 ## In `Pipeline/` übernehmen
