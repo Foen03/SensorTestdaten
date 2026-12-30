@@ -1,0 +1,14 @@
+.venv/
+.cache/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+*.mcap
+*.zip
+/data/
+/runs/
+.env
+.idea/
+.vscode/
